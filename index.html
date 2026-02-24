@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PORTFOLIO.</div>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#assignments">Assignments</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="profile-image-container">
+                    <img src="profile.jpeg" alt="Bhuvana Priya" class="profile-image">
+                </div>
+                <div class="hero-content">
+                    <h1>Hello, I'm <span class="highlight">Bhuvana Priya</span></h1>
+                    <p>I am a Textile Engineering student with a strong interest in innovation and sustainable
+                        materials. I
+                        focus on applying engineering principles to practical problem-solving and collaborative project
+                        work. Motivated by continuous learning and professional growth, I aim to contribute effectively
+                        to
+                        technology-driven textile solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+
+            <h3 class="skill-category-title">Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-scroll"></i>
+                    <h3> TEXTILE TESTING AND INSPECTION</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>CAD TOOLS</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>FABRIC STRUCTURE AND PROPERTIES DESIGNING</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-search"></i>
+                    <h3> QUALITY EVALUATION</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cube"></i>
+                    <h3>3D MODELLING</h3>
+                </div>
+                <!-- Add more skills as needed -->
+            </div>
+
+            <h3 class="skill-category-title">Soft Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-users"></i>
+                    <h3>TEAMWORK</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>PROBLEM SOLVING</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>LEADERSHIP</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>TIME MANAGEMENT </h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>ADAPTABILITY </h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignments Section -->
+    <section id="assignments">
+        <div class="container">
+            <h2 class="section-title">Assignments</h2>
+            <div class="assignments-grid">
+                <!-- Example Assignment Card -->
+                <div class="assignment-card">
+                    <div class="card-image">
+                        <span class="assignment-number">1</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Assignment 1</h3>
+                        <p>This assignment focuses on developing an interactive game using Scratch. The project
+                            implements sprite cloning, event-driven programming, randomization, and real-time score
+                            tracking to create engaging gameplay.</p>
+                        <a href="#" class="card-link" onclick="openModal('project1')">View Project &rarr;</a>
+
+                    </div>
+                </div>
+
+                <div class="assignment-card">
+                    <div class="card-image">
+                        <span class="assignment-number">2</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Assignment 2</h3>
+                        <p>This assignment involves designing and simulating basic electronic circuits using Tinkercad.
+                            The project explores practical wiring techniques, component behavior, and circuit
+                            functionality through virtual breadboard simulations.</p>
+                        <a href="#" class="card-link" onclick="openModal('project2')">View Project &rarr;</a>
+
+                    </div>
+                </div>
+                <div class="assignment-card">
+                    <div class="card-image">
+                        <span class="assignment-number">3</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Assignment 3</h3>
+                        <p>This assignment focuses on developing a simple game application using MIT App Inventor. It
+                            emphasizes event-driven logic, user interaction, and interface design while introducing
+                            fundamental concepts of mobile app development.</p>
+                        <a href="#" class="card-link" onclick="openModal('project3')">View Project &rarr;</a>
+
+                    </div>
+                </div>
+                <div class="assignment-card">
+                    <div class="card-image">
+                        <span class="assignment-number">4</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Assignment 4</h3>
+                        <p>This assignment involves creating digital designs using Autodesk software. The project
+                            focuses on precision, dimensions, and design principles while developing an understanding of
+                            CAD modeling.</p>
+                        <a href="#" class="card-link" onclick="openModal('project4')">View Project &rarr;</a>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-info">Feel free to reach out for collaborations or just a friendly hello!</p>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/bhuvana-priya-m-436ba7376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    class="social-icon" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:bhuvanapriya.23tt@kct.ac.in" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Content will be injected here via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
